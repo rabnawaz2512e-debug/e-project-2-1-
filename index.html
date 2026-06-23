@@ -1,0 +1,1910 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+
+    <title>Golden Dial — Men's Luxury Watches</title>
+
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Bootstrap CSS v5.3.8 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* ─── RESET & BASE ─── */
+        html{
+            scroll-behavior: smooth;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #0b0b0b;
+            font-family: 'Inter', sans-serif;
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5 {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .gold-text {
+            color: #d4af37;
+        }
+
+        .gold-border {
+            border-color: #d4af37;
+        }
+
+        .bg-gold {
+            background: #d4af37;
+        }
+
+        .btn-gold {
+            background: #d4af37;
+            color: #0b0b0b;
+            border: none;
+            padding: 10px 30px;
+            font-weight: 600;
+            border-radius: 30px;
+            transition: 0.4s;
+            letter-spacing: 0.5px;
+        }
+
+        .btn-gold:hover {
+            background: #b8962c;
+            color: #fff;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(212, 175, 55, 0.4);
+        }
+
+        .btn-outline-gold {
+            background: transparent;
+            color: #d4af37;
+            border: 2px solid #d4af37;
+            padding: 8px 25px;
+            font-weight: 600;
+            border-radius: 30px;
+            transition: 0.4s;
+        }
+
+        .btn-outline-gold:hover {
+            background: #d4af37;
+            color: #0b0b0b;
+            transform: translateY(-3px);
+        }
+
+        .section-title {
+            font-size: 3rem;
+            font-weight: 900;
+            letter-spacing: 2px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background: #d4af37;
+        }
+
+        /* ─── TOP BAR ─── */
+        .top-bar {
+            background: #d4af37;
+            color: #0b0b0b;
+            font-size: 0.85rem;
+            padding: 6px 0;
+            letter-spacing: 0.5px;
+            font-weight: 600;
+        }
+
+        .top-bar a {
+            color: #0b0b0b;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .top-bar a:hover {
+            color: #fff;
+        }
+
+        /* ─── NAVBAR ─── */
+        .navbar {
+            background: #0b0b0b !important;
+            padding: 12px 0;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+            position: sticky;
+            top: 0;
+            z-index: 1050;
+        }
+
+        .navbar-brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .navbar-brand img {
+            height: 45px;
+            width: auto;
+        }
+
+        .navbar-brand span {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: #d4af37;
+            letter-spacing: 2px;
+        }
+
+        .nav-link {
+            color: #ccc !important;
+            font-weight: 500;
+            font-size: 0.95rem;
+            letter-spacing: 0.5px;
+            padding: 8px 18px !important;
+            transition: 0.3s;
+            position: relative;
+            cursor: pointer;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 0;
+            height: 2px;
+            background: #d4af37;
+            transition: 0.3s;
+        }
+
+        .nav-link:hover {
+            color: #d4af37 !important;
+        }
+
+        .nav-link:hover::after {
+            width: 60%;
+        }
+
+        .nav-link.active {
+            color: #d4af37 !important;
+        }
+
+        .nav-link.active::after {
+            width: 60%;
+        }
+
+        .nav-icons {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+        }
+
+        .nav-icons a {
+            color: #ccc;
+            font-size: 1.1rem;
+            transition: 0.3s;
+            position: relative;
+        }
+
+        .nav-icons a:hover {
+            color: #d4af37;
+            transform: translateY(-2px);
+        }
+
+        .nav-icons .cart-badge {
+            position: absolute;
+            top: -8px;
+            right: -10px;
+            background: #d4af37;
+            color: #0b0b0b;
+            font-size: 0.6rem;
+            font-weight: 700;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* ─── PAGE SECTIONS (SPA) ─── */
+        .page-section {
+            display: none;
+            animation: fadeIn 0.4s ease-in-out;
+        }
+
+        .page-section.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* ─── HERO SLIDER ─── */
+        .hero-slider {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-slider .carousel-item {
+            height: 90vh;
+            min-height: 500px;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+
+        .hero-slider .carousel-item::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(11, 11, 11, 0.85) 0%, rgba(11, 11, 11, 0.4) 60%, transparent 100%);
+            z-index: 1;
+        }
+
+        .hero-slider .carousel-item .hero-content {
+            position: absolute;
+            top: 50%;
+            left: 8%;
+            transform: translateY(-50%);
+            z-index: 2;
+            max-width: 600px;
+        }
+
+        .hero-slider .hero-content .badge-gold {
+            display: inline-block;
+            background: #d4af37;
+            color: #0b0b0b;
+            padding: 5px 20px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            border-radius: 30px;
+            margin-bottom: 20px;
+        }
+
+        .hero-slider .hero-content h1 {
+            font-size: 4.2rem;
+            font-weight: 900;
+            line-height: 1.1;
+            margin-bottom: 15px;
+        }
+
+        .hero-slider .hero-content h1 .gold-text {
+            color: #d4af37;
+        }
+
+        .hero-slider .hero-content p {
+            font-size: 1.1rem;
+            color: #bbb;
+            margin-bottom: 30px;
+            max-width: 450px;
+            line-height: 1.8;
+        }
+
+        .hero-slider .hero-content .btn-group {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .hero-slider .carousel-control-prev,
+        .hero-slider .carousel-control-next {
+            width: 60px;
+            height: 60px;
+            background: rgba(212, 175, 55, 0.15);
+            border-radius: 50%;
+            top: 50%;
+            transform: translateY(-50%);
+            opacity: 0;
+            transition: 0.4s;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+        }
+
+        .hero-slider:hover .carousel-control-prev,
+        .hero-slider:hover .carousel-control-next {
+            opacity: 1;
+        }
+
+        .hero-slider .carousel-control-prev {
+            left: 30px;
+        }
+        .hero-slider .carousel-control-next {
+            right: 30px;
+        }
+
+        .hero-slider .carousel-control-prev-icon,
+        .hero-slider .carousel-control-next-icon {
+            filter: invert(1) brightness(2);
+        }
+
+        .hero-slider .carousel-indicators {
+            bottom: 40px;
+            gap: 10px;
+        }
+
+        .hero-slider .carousel-indicators button {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            border: 2px solid #d4af37;
+            background: transparent;
+            opacity: 1;
+        }
+
+        .hero-slider .carousel-indicators button.active {
+            background: #d4af37;
+            border-color: #d4af37;
+        }
+
+        /* ─── PRODUCT CARDS ─── */
+        .product-card {
+            background: #121212;
+            border-radius: 16px;
+            overflow: hidden;
+            transition: 0.5s;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            position: relative;
+        }
+
+        .product-card:hover {
+            transform: translateY(-12px);
+            border-color: rgba(212, 175, 55, 0.4);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8), 0 0 30px rgba(212, 175, 55, 0.05);
+        }
+
+        .product-card .product-img {
+            height: 260px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #1a1a1a;
+            padding: 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .product-card .product-img img {
+            max-height: 100%;
+            max-width: 100%;
+            object-fit: contain;
+            transition: 0.6s;
+            filter: drop-shadow(0 10px 30px rgba(0, 0, 0, 0.5));
+        }
+
+        .product-card:hover .product-img img {
+            transform: scale(1.06);
+        }
+
+        .product-card .product-badge {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background: #d4af37;
+            color: #0b0b0b;
+            font-size: 0.7rem;
+            font-weight: 700;
+            padding: 4px 14px;
+            border-radius: 30px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            z-index: 2;
+        }
+
+        .product-card .product-wishlist {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: rgba(11, 11, 11, 0.7);
+            color: #fff;
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: 0.3s;
+            cursor: pointer;
+            z-index: 2;
+            text-decoration: none;
+        }
+
+        .product-card .product-wishlist:hover {
+            background: #d4af37;
+            color: #0b0b0b;
+            border-color: #d4af37;
+        }
+
+        .product-card .card-body {
+            padding: 20px 22px 25px;
+        }
+
+        .product-card .card-body .product-category {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #d4af37;
+            font-weight: 600;
+        }
+
+        .product-card .card-body h5 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin: 6px 0 8px;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .product-card .card-body .rating {
+            color: #d4af37;
+            font-size: 0.8rem;
+            margin-bottom: 8px;
+        }
+
+        .product-card .card-body .rating span {
+            color: #888;
+            font-size: 0.75rem;
+        }
+
+        .product-card .card-body .price {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: #d4af37;
+        }
+
+        .product-card .card-body .price .old-price {
+            color: #666;
+            font-size: 0.9rem;
+            text-decoration: line-through;
+            margin-left: 10px;
+            font-weight: 400;
+        }
+
+        .product-card .card-body .btn-gold-sm {
+            background: #d4af37;
+            color: #0b0b0b;
+            border: none;
+            padding: 8px 20px;
+            font-weight: 600;
+            font-size: 0.8rem;
+            border-radius: 30px;
+            transition: 0.3s;
+            width: 100%;
+            margin-top: 12px;
+        }
+
+        .product-card .card-body .btn-gold-sm:hover {
+            background: #b8962c;
+            color: #fff;
+            transform: translateY(-2px);
+        }
+
+        /* ─── CATEGORY BANNER ─── */
+        .category-banner {
+            background: linear-gradient(135deg, #0b0b0b 0%, #1a1408 100%);
+            border-radius: 20px;
+            padding: 60px 50px;
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .category-banner::before {
+            content: '⌚';
+            position: absolute;
+            right: -30px;
+            top: -30px;
+            font-size: 18rem;
+            opacity: 0.04;
+            transform: rotate(15deg);
+        }
+
+        .category-banner h2 {
+            font-size: 2.8rem;
+            font-weight: 900;
+        }
+
+        .category-banner p {
+            color: #aaa;
+            max-width: 500px;
+        }
+
+        /* ─── TESTIMONIALS ─── */
+        .testimonial-card {
+            background: #121212;
+            border-radius: 16px;
+            padding: 30px 28px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: 0.4s;
+        }
+
+        .testimonial-card:hover {
+            border-color: rgba(212, 175, 55, 0.3);
+        }
+
+        .testimonial-card .stars {
+            color: #d4af37;
+            margin-bottom: 12px;
+        }
+
+        .testimonial-card p {
+            color: #bbb;
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+
+        .testimonial-card .client {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-top: 16px;
+        }
+
+        .testimonial-card .client img {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid #d4af37;
+        }
+
+        .testimonial-card .client .name {
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        .testimonial-card .client .role {
+            font-size: 0.75rem;
+            color: #888;
+        }
+
+        /* ─── SHOP FILTER SIDEBAR ─── */
+        .filter-sidebar {
+            background: #121212;
+            border-radius: 16px;
+            padding: 28px 24px;
+            border: 1px solid rgba(255, 255, 255, 0.06);
+        }
+
+        .filter-sidebar h5 {
+            font-family: 'Inter', sans-serif;
+            font-weight: 700;
+            color: #d4af37;
+            margin-bottom: 16px;
+        }
+
+        .filter-sidebar .form-check-label {
+            font-size: 0.9rem;
+            color: #bbb;
+        }
+
+        .filter-sidebar .form-check-input:checked {
+            background-color: #d4af37;
+            border-color: #d4af37;
+        }
+
+        .filter-sidebar .form-range::-webkit-slider-thumb {
+            background: #d4af37;
+        }
+
+        .filter-sidebar .form-range::-moz-range-thumb {
+            background: #d4af37;
+        }
+
+        /* ─── ABOUT PAGE ─── */
+        .about-story img {
+            border-radius: 16px;
+            filter: grayscale(0.2);
+            transition: 0.5s;
+        }
+
+        .about-story img:hover {
+            filter: grayscale(0);
+            transform: scale(1.01);
+        }
+
+        .team-card {
+            background: #121212;
+            border-radius: 16px;
+            padding: 30px 20px;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: 0.4s;
+        }
+
+        .team-card:hover {
+            border-color: rgba(212, 175, 55, 0.3);
+            transform: translateY(-8px);
+        }
+
+        .team-card img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 16px;
+            border: 3px solid #d4af37;
+            padding: 4px;
+        }
+
+        .team-card h5 {
+            font-family: 'Inter', sans-serif;
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+
+        .team-card .role {
+            color: #d4af37;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        /* ─── CONTACT PAGE ─── */
+        .contact-info-box {
+            background: #121212;
+            border-radius: 16px;
+            padding: 30px 28px;
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            height: 100%;
+            transition: 0.3s;
+        }
+
+        .contact-info-box:hover {
+            border-color: rgba(212, 175, 55, 0.3);
+        }
+
+        .contact-info-box i {
+            color: #d4af37;
+            font-size: 1.8rem;
+            margin-bottom: 12px;
+        }
+
+        .contact-form .form-control {
+            background: #1a1a1a;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            color: #fff;
+            padding: 12px 16px;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .contact-form .form-control:focus {
+            border-color: #d4af37;
+            box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.15);
+            background: #1a1a1a;
+            color: #fff;
+        }
+
+        .contact-form .form-control::placeholder {
+            color: #666;
+        }
+
+        .contact-form .form-label {
+            color: #ccc;
+            font-weight: 500;
+            font-size: 0.9rem;
+        }
+
+        /* ─── FOOTER ─── */
+        .footer {
+            background: #080808;
+            color: #fff;
+            padding: 70px 0 20px;
+            border-top: 2px solid rgba(212, 175, 55, 0.15);
+            margin-top: 60px;
+        }
+
+        .footer .footer-brand {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #d4af37;
+            letter-spacing: 2px;
+        }
+
+        .footer .footer-brand img {
+            height: 40px;
+            margin-right: 10px;
+        }
+
+        .footer p {
+            color: #999;
+            font-size: 0.9rem;
+            line-height: 1.8;
+        }
+
+        .footer h4 {
+            color: #d4af37;
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 18px;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .footer ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .footer ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer ul li a {
+            color: #999;
+            text-decoration: none;
+            transition: 0.3s;
+            font-size: 0.9rem;
+            cursor: pointer;
+        }
+
+        .footer ul li a:hover {
+            color: #d4af37;
+            padding-left: 6px;
+        }
+
+        .footer .social-icons a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.05);
+            color: #ccc;
+            font-size: 1rem;
+            transition: 0.3s;
+            margin-right: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            text-decoration: none;
+        }
+
+        .footer .social-icons a:hover {
+            background: #d4af37;
+            color: #0b0b0b;
+            transform: translateY(-4px);
+            border-color: #d4af37;
+        }
+
+        .footer .payment-icons i {
+            font-size: 2.2rem;
+            color: #888;
+            margin-right: 14px;
+            transition: 0.3s;
+        }
+
+        .footer .payment-icons i:hover {
+            color: #d4af37;
+            transform: translateY(-3px);
+        }
+
+        .footer .newsletter-input {
+            display: flex;
+            gap: 0;
+            margin-top: 12px;
+        }
+
+        .footer .newsletter-input input {
+            flex: 1;
+            padding: 12px 18px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            background: #121212;
+            color: #fff;
+            border-radius: 30px 0 0 30px;
+            outline: none;
+            font-size: 0.9rem;
+        }
+
+        .footer .newsletter-input input::placeholder {
+            color: #666;
+        }
+
+        .footer .newsletter-input button {
+            padding: 12px 24px;
+            background: #d4af37;
+            color: #0b0b0b;
+            border: none;
+            border-radius: 0 30px 30px 0;
+            font-weight: 700;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+        .footer .newsletter-input button:hover {
+            background: #b8962c;
+            color: #fff;
+        }
+
+        .footer .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+            padding-top: 20px;
+            margin-top: 40px;
+            text-align: center;
+            font-size: 0.85rem;
+            color: #666;
+        }
+
+        .footer .footer-bottom span {
+            color: #d4af37;
+        }
+
+        /* ─── RESPONSIVE ─── */
+        @media (max-width: 992px) {
+            .hero-slider .carousel-item {
+                height: 70vh;
+                min-height: 400px;
+            }
+
+            .hero-slider .hero-content h1 {
+                font-size: 2.8rem;
+            }
+
+            .hero-slider .hero-content {
+                left: 5%;
+                max-width: 90%;
+            }
+
+            .section-title {
+                font-size: 2.2rem;
+            }
+
+            .category-banner {
+                padding: 40px 30px;
+            }
+
+            .category-banner h2 {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero-slider .carousel-item {
+                height: 60vh;
+                min-height: 350px;
+            }
+
+            .hero-slider .hero-content h1 {
+                font-size: 2rem;
+            }
+
+            .hero-slider .hero-content p {
+                font-size: 0.9rem;
+            }
+
+            .hero-slider .carousel-control-prev,
+            .hero-slider .carousel-control-next {
+                width: 40px;
+                height: 40px;
+                opacity: 0.6;
+            }
+
+            .hero-slider .carousel-control-prev {
+                left: 10px;
+            }
+            .hero-slider .carousel-control-next {
+                right: 10px;
+            }
+
+            .product-card .product-img {
+                height: 220px;
+            }
+
+            .footer .footer-brand {
+                font-size: 1.4rem;
+            }
+
+            .filter-sidebar {
+                margin-bottom: 30px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .hero-slider .carousel-item {
+                height: 50vh;
+                min-height: 300px;
+            }
+
+            .hero-slider .hero-content h1 {
+                font-size: 1.5rem;
+            }
+
+            .hero-slider .hero-content .badge-gold {
+                font-size: 0.6rem;
+                padding: 3px 14px;
+            }
+
+            .hero-slider .hero-content .btn-group .btn {
+                font-size: 0.8rem;
+                padding: 8px 18px;
+            }
+
+            .section-title {
+                font-size: 1.6rem;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- ═══════════ TOP BAR ═══════════ -->
+    <div class="top-bar">
+        <div class="container d-flex justify-content-between align-items-center flex-wrap">
+            <span><i class="fa-solid fa-truck-fast me-2"></i> Free Shipping on orders over $200</span>
+            <div>
+                <a href="#" class="me-3"><i class="fa-regular fa-clock me-1"></i> Mon–Sat 10AM–8PM</a>
+                <a href="#"><i class="fa-regular fa-envelope me-1"></i> info@goldendial.com</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ═══════════ NAVBAR ═══════════ -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+
+            <a class="navbar-brand" href="#" onclick="showPage('home')">
+                <img src="https://img.icons8.com/color/48/000000/clock--v1.png" alt="Golden Dial">
+                <span>Golden Dial</span>
+            </a>
+
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars text-warning fs-3"></i>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" data-page="home" onclick="showPage('home')">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" data-page="shop" onclick="showPage('shop')">Shop</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" data-page="about" onclick="showPage('about')">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" data-page="contact" onclick="showPage('contact')">Contact</a>
+                    </li>
+                </ul>
+
+                <div class="nav-icons">
+                    <a href="#" title="Search"><i class="fa-solid fa-magnifying-glass"></i></a>
+                    <a href="#" title="Account"><i class="fa-regular fa-user"></i></a>
+                    <a href="#" title="Wishlist"><i class="fa-regular fa-heart"></i></a>
+                    <a href="#" title="Cart" style="position:relative;" >
+                        
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span id="cart-count">0</span>
+                        <span class="cart-badge">3</span>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- ═══════════ MAIN CONTENT (SPA) ═══════════ -->
+    <main>
+
+        <!-- ================================================== -->
+        <!-- PAGE 1: HOME                                        -->
+        <!-- ================================================== -->
+        <section id="page-home" class="page-section active">
+
+            <!-- HERO SLIDER -->
+            <div class="hero-slider">
+
+                <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
+
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+                        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+                        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+                    </div>
+
+                    <div class="carousel-inner">
+
+                        <div class="carousel-item active"
+                            style="background-image: url('https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=1400&q=80');">
+                            <div class="hero-content">
+                                <span class="badge-gold"><i class="fa-regular fa-star me-1"></i> 2026 Collection</span>
+                                <h1>Elevate Your <br><span class="gold-text">Wrist Game</span></h1>
+                                <p>Discover the perfect blend of craftsmanship and style. Our men's collection is designed for those who value precision and elegance.</p>
+                                <div class="btn-group">
+                                   <a href="#" class="btn btn-gold" onclick="showPage('shop'); return false;">
+    Shop Now
+                        </a>
+                                  <a href="#" class="btn btn-outline-light"
+                                       onclick="showPage('about'); return false;">
+                                         Explore
+                             </a>  
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item"
+                            style="background-image: url('https://images.unsplash.com/photo-1587836374828-4dbafa94cf0e?w=1400&q=80');">
+                            <div class="hero-content">
+                                <span class="badge-gold"><i class="fa-regular fa-gem me-1"></i> Luxury Edition</span>
+                                <h1>Timeless <br><span class="gold-text">Elegance</span></h1>
+                                <p>Each timepiece is a masterpiece of horology. Built with premium materials and Swiss precision for the modern gentleman.</p>
+                                <div class="btn-group">
+                                    <a href="#" class="btn btn-gold" onclick="showPage('shop')">View Collection</a>
+                                    <a href="#" class="btn btn-outline-gold" onclick="showPage('contact')">Learn More</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item"
+                            style="background-image: url('https://images.unsplash.com/photo-1614164185128-e4ec99c436f7?w=1400&q=80');">
+                            <div class="hero-content">
+                                <span class="badge-gold"><i class="fa-regular fa-clock me-1"></i> New Arrivals</span>
+                                <h1>Bold. Refined. <br><span class="gold-text">Unstoppable.</span></h1>
+                                <p>Step into the future with our latest men's timepieces. From classic leather straps to modern steel bracelets — find your signature.</p>
+                                <div class="btn-group">
+                                    <a href="#" class="btn btn-gold" onclick="showPage('shop')">Discover Now</a>
+                                    <a href="#" class="btn btn-outline-gold" onclick="showPage('contact')">Wishlist</a>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                         <span class="visually-hidden">Next</span>
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- BEST SELLERS -->
+            <section class="container my-5 pt-4">
+                <div class="text-center mb-5">
+                    <span class="text-uppercase gold-text fw-bold" style="letter-spacing:3px;font-size:0.8rem;">— Collection —</span>
+                    <h2 class="section-title">Best Sellers</h2>
+                </div>
+
+                <div id="products" class="row g-4 ">
+
+                    <div class="col-lg-3 col-md-6">
+                        <div class="product-card">
+                            <div class="product-img">
+                                <span class="product-badge">Best Seller</span>
+                                <a href="#" class="product-wishlist"><i class="fa-regular fa-heart"></i></a>
+                                <img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=400&q=80" alt="Watch">
+                            </div>
+                            <div class="card-body">
+                                <div class="product-category">Men's • Automatic</div>
+                                <h5>Classic Chronograph</h5>
+                                <div class="rating">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star-half-stroke"></i>
+                                    <span>(142)</span>
+                                </div>
+                                <div class="price">$299 <span class="old-price">$450</span></div>
+                                <button class="btn btn-gold-sm add-to-cart"><i class="fa-solid fa-cart-plus me-2"></i>
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6">
+                        <div class="product-card">
+                            <div class="product-img">
+                                <span class="product-badge">New</span>
+                                <a href="#" class="product-wishlist"><i class="fa-regular fa-heart"></i></a>
+                                <img src="https://images.unsplash.com/photo-1587836374828-4dbafa94cf0e?w=400&q=80" alt="Watch">
+                            </div>
+                            <div class="card-body">
+                                <div class="product-category">Men's • Quartz</div>
+                                <h5>Silver Aura</h5>
+                                <div class="rating">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    <i class="fa-regular fa-star"></i>
+                                    <span>(89)</span>
+                                </div>
+                                <div class="price">$199 <span class="old-price">$280</span></div>
+                                <button class="btn btn-gold-sm add-to-cart"><i class="fa-solid fa-cart-plus me-2"></i>
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6">
+                        <div class="product-card">
+                            <div class="product-img">
+                                <span class="product-badge">Premium</span>
+                                <a href="#" class="product-wishlist"><i class="fa-regular fa-heart"></i></a>
+                                <img src="./images/istockphoto-471712723-1024x1024.jpg" alt="Watch">
+                            </div>
+                            <div class="card-body">
+                                <div class="product-category">Men's • Automatic</div>
+                                <h5>Royal Gold Edition</h5>
+                                <div class="rating">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <span>(213)</span>
+                                </div>
+                                <div class="price">$549 <span class="old-price">$720</span></div>
+                                <button class="btn btn-gold-sm add-to-cart"><i class="fa-solid fa-cart-plus me-2"></i>
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6">
+                        <div class="product-card">
+                            <div class="product-img">
+                                <span class="product-badge">Sale</span>
+                                <a href="#" class="product-wishlist"><i class="fa-regular fa-heart"></i></a>
+                                <img src="https://images.unsplash.com/photo-1542496658-e33a6d0d50f6?w=400&q=80" alt="Watch">
+                            </div>
+                            <div class="card-body">
+                                <div class="product-category">Men's • Chronograph</div>
+                                <h5>Black Ops Pro</h5>
+                                <div class="rating">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star-half-stroke"></i>
+                                    <span>(167)</span>
+                                </div>
+                                <div class="price">$349 <span class="old-price">$520</span></div>
+                                <button class="btn btn-gold-sm add-to-cart"><i class="fa-solid fa-cart-plus me-2"></i>
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- CATEGORY BANNER -->
+            <section class="container my-5">
+                <div class="category-banner d-flex flex-column flex-md-row align-items-center justify-content-between">
+                    <div>
+                        <span class="gold-text fw-bold text-uppercase" style="letter-spacing:2px;font-size:0.8rem;">— Men's Collection —</span>
+                        <h2>Find Your <span class="gold-text">Perfect Match</span></h2>
+                        <p>From sporty chronographs to elegant dress watches — every man deserves a timepiece that tells his story.</p>
+                        <a href="#" class="btn btn-gold mt-2" onclick="showPage('shop')">View All Watches</a>
+                    </div>
+                    <div class="mt-3 mt-md-0">
+                        <i class="fa-regular fa-clock" style="font-size:5rem;color:#d4af37;opacity:0.4;"></i>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ALL MEN'S WATCHES (preview) -->
+            <section class="container my-5">
+                <div class="text-center mb-5">
+                    <span class="text-uppercase gold-text fw-bold" style="letter-spacing:3px;font-size:0.8rem;">— Shop All —</span>
+                    <h2 class="section-title">Men's Watches</h2>
+                </div>
+
+                <div class="row g-4">
+
+                    <div class="col-lg-3 col-md-6">
+                        <div class="product-card">
+                            <div class="product-img">
+                                <a href="#" class="product-wishlist"><i class="fa-regular fa-heart"></i></a>
+                                <img src="https://images.unsplash.com/photo-1542496658-e33a6d0d50f6?w=400&q=80" alt="Watch">
+                            </div>
+                            <div class="card-body">
+                                <div class="product-category">Men's • Sport</div>
+                                <h5>Diver's Edge</h5>
+                                <div class="rating">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    <i class="fa-regular fa-star"></i>
+                                    <span>(56)</span>
+                                </div>
+                                <div class="price">$279</div>
+                                <button class="btn-gold-sm"><i class="fa-solid fa-cart-plus me-2"></i>Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6">
+                        <div class="product-card">
+                            <div class="product-img">
+                                <span class="product-badge">Exclusive</span>
+                                <a href="#" class="product-wishlist"><i class="fa-regular fa-heart"></i></a>
+                                <img src="https://images.unsplash.com/photo-1587836374828-4dbafa94cf0e?w=400&q=80" alt="Watch">
+                            </div>
+                            <div class="card-body">
+                                <div class="product-category">Men's • Dress</div>
+                                <h5>Gold Leaf</h5>
+                                <div class="rating">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <span>(98)</span>
+                                </div>
+                                <div class="price">$459</div>
+                                <button class="btn-gold-sm"><i class="fa-solid fa-cart-plus me-2"></i>Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6">
+                        <div class="product-card">
+                            <div class="product-img">
+                                <span class="product-badge">Sale</span>
+                                <a href="#" class="product-wishlist"><i class="fa-regular fa-heart"></i></a>
+                                <img src="https://images.unsplash.com/photo-1614164185128-e4ec99c436f7?w=400&q=80" alt="Watch">
+                            </div>
+                            <div class="card-body">
+                                <div class="product-category">Men's • Pilot</div>
+                                <h5>Sky Commander</h5>
+                                <div class="rating">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star-half-stroke"></i>
+                                    <span>(134)</span>
+                                </div>
+                                <div class="price">$389 <span class="old-price">$490</span></div>
+                                <button class="btn-gold-sm"><i class="fa-solid fa-cart-plus me-2"></i>Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6">
+                        <div class="product-card">
+                            <div class="product-img">
+                                <a href="#" class="product-wishlist"><i class="fa-regular fa-heart"></i></a>
+                                <img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=400&q=80" alt="Watch">
+                            </div>
+                            <div class="card-body">
+                                <div class="product-category">Men's • Classic</div>
+                                <h5>Heritage Silver</h5>
+                                <div class="rating">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    <i class="fa-regular fa-star"></i>
+                                    <span>(72)</span>
+                                </div>
+                                <div class="price">$219</div>
+                                <button class="btn-gold-sm"><i class="fa-solid fa-cart-plus me-2"></i>Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- TESTIMONIALS -->
+            <section class="container my-5">
+                <div class="text-center mb-5">
+                    <span class="text-uppercase gold-text fw-bold" style="letter-spacing:3px;font-size:0.8rem;">— Testimonials —</span>
+                    <h2 class="section-title">What Our Clients Say</h2>
+                </div>
+
+                <div class="row g-4">
+
+                    <div class="col-md-4">
+                        <div class="testimonial-card">
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p>"Absolutely love my new Golden Dial watch. The craftsmanship is outstanding and it arrived in beautiful packaging. A true heirloom piece."</p>
+                            <div class="client">
+                                <img src="./images/photo-1662031233928-3deae9710858.avif" alt="Client">
+                                <div>
+                                    <div class="name">James Mitchell</div>
+                                    <div class="role">CEO, TechVault</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="testimonial-card">
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p>"I've been wearing my Aura watch daily for over a year now. Still looks brand new. The gold accents catch compliments everywhere I go."</p>
+                            <div class="client">
+                                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80" alt="Client">
+                                <div>
+                                    <div class="name">David Chen</div>
+                                    <div class="role">Architect</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="testimonial-card">
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                            <p>"Exceptional customer service and the watch exceeded my expectations. The automatic movement is smooth and keeps perfect time. Highly recommend."</p>
+                            <div class="client">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80" alt="Client">
+                                <div>
+                                    <div class="name">Michael Torres</div>
+                                    <div class="role">Entrepreneur</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+        </section>
+        <!-- END PAGE HOME -->
+
+
+        <!-- ================================================== -->
+        <!-- PAGE 2: SHOP                                        -->
+        <!-- ================================================== -->
+        <section id="page-shop" class="page-section">
+
+            <div class="container my-5 pt-4">
+                <div class="text-center mb-5">
+                    <span class="text-uppercase gold-text fw-bold" style="letter-spacing:3px;font-size:0.8rem;">— Explore —</span>
+                    <h2 class="section-title">Our Collection</h2>
+                </div>
+
+                <div class="row">
+
+                    <!-- Filter Sidebar -->
+                    <div class="col-lg-3 mb-4">
+                        <div class="filter-sidebar">
+                            <h5><i class="fa-solid fa-sliders me-2"></i>Filters</h5>
+                            <hr class="border-secondary">
+
+                            <div class="mb-3">
+                                <h6 class="text-white-50 fw-bold">Category</h6>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="cat1" checked>
+                                    <label class="form-check-label" for="cat1">Men's (24)</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="cat2">
+                                    <label class="form-check-label" for="cat2">Women's (12)</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="cat3">
+                                    <label class="form-check-label" for="cat3">Sport (8)</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="cat4">
+                                    <label class="form-check-label" for="cat4">Luxury (6)</label>
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <h6 class="text-white-50 fw-bold">Price Range</h6>
+                                <label for="priceRange" class="form-label text-white-50">$50 – $800</label>
+                                <input type="range" class="form-range" id="priceRange" min="0" max="1000" step="10" value="500">
+                            </div>
+
+                            <div>
+                                <h6 class="text-white-50 fw-bold">Movement</h6>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="movement" id="mov1" checked>
+                                    <label class="form-check-label" for="mov1">All</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="movement" id="mov2">
+                                    <label class="form-check-label" for="mov2">Automatic</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="movement" id="mov3">
+                                    <label class="form-check-label" for="mov3">Quartz</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="movement" id="mov4">
+                                    <label class="form-check-label" for="mov4">Mechanical</label>
+                                </div>
+                            </div>
+
+                            <button class="btn btn-gold w-100 mt-3">Apply Filters</button>
+                        </div>
+                    </div>
+
+                    <!-- Product Grid -->
+                    <div class="col-lg-9">
+                        <div class="row g-4">
+
+                            <div class="col-md-6 col-xl-4">
+                                <div class="product-card">
+                                    <div class="product-img">
+                                        <span class="product-badge">New</span>
+                                        <a href="#" class="product-wishlist"><i class="fa-regular fa-heart"></i></a>
+                                        <img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=400&q=80" alt="Watch">
+                                    </div>
+                                    <div class="card-body">
+                                        <div class="product-category">Men's • Automatic</div>
+                                        <h5>Pilot Navigator</h5>
+                                        <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i> <span>(43)</span></div>
+                                        <div class="price">$329</div>
+                                        <button class="btn-gold-sm"><i class="fa-solid fa-cart-plus me-2"></i>Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-md-6 col-xl-4">
+                                <div class="product-card">
+                                    <div class="product-img">
+                                        <span class="product-badge">Sale</span>
+                                        <a href="#" class="product-wishlist"><i class="fa-regular fa-heart"></i></a>
+                                        <img src="https://images.unsplash.com/photo-1587836374828-4dbafa94cf0e?w=400&q=80" alt="Watch">
+                                    </div>
+                                    <div class="card-body">
+                                        <div class="product-category">Men's • Quartz</div>
+                                        <h5>Steel Chrono</h5>
+                                        <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i> <span>(78)</span></div>
+                                        <div class="price">$249 <span class="old-price">$310</span></div>
+                                        <button class="btn-gold-sm"><i class="fa-solid fa-cart-plus me-2"></i>Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-md-6 col-xl-4">
+                                <div class="product-card">
+                                    <div class="product-img">
+                                        <span class="product-badge">Premium</span>
+                                        <a href="#" class="product-wishlist"><i class="fa-regular fa-heart"></i></a>
+                                        <img src="https://images.unsplash.com/photo-1614164185128-e4ec99c436f7?w=400&q=80" alt="Watch">
+                                    </div>
+                                    <div class="card-body">
+                                        <div class="product-category">Men's • Mechanical</div>
+                                        <h5>Heritage Gold</h5>
+                                        <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i> <span>(112)</span></div>
+                                        <div class="price">$679</div>
+                                        <button class="btn-gold-sm"><i class="fa-solid fa-cart-plus me-2"></i>Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-md-6 col-xl-4">
+                                <div class="product-card">
+                                    <div class="product-img">
+                                        <a href="#" class="product-wishlist"><i class="fa-regular fa-heart"></i></a>
+                                        <img src="https://images.unsplash.com/photo-1542496658-e33a6d0d50f6?w=400&q=80" alt="Watch">
+                                    </div>
+                                    <div class="card-body">
+                                        <div class="product-category">Men's • Sport</div>
+                                        <h5>Deep Diver</h5>
+                                        <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i> <span>(34)</span></div>
+                                        <div class="price">$399</div>
+                                        <button class="btn-gold-sm"><i class="fa-solid fa-cart-plus me-2"></i>Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-md-6 col-xl-4">
+                                <div class="product-card">
+                                    <div class="product-img">
+                                        <span class="product-badge">Exclusive</span>
+                                        <a href="#" class="product-wishlist"><i class="fa-regular fa-heart"></i></a>
+                                        <img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=400&q=80" alt="Watch">
+                                    </div>
+                                    <div class="card-body">
+                                        <div class="product-category">Men's • Dress</div>
+                                        <h5>Rose Gold Trim</h5>
+                                        <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i> <span>(95)</span></div>
+                                        <div class="price">$489</div>
+                                        <button class="btn-gold-sm"><i class="fa-solid fa-cart-plus me-2"></i>Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-md-6 col-xl-4">
+                                <div class="product-card">
+                                    <div class="product-img">
+                                        <a href="#" class="product-wishlist"><i class="fa-regular fa-heart"></i></a>
+                                        <img src="https://images.unsplash.com/photo-1587836374828-4dbafa94cf0e?w=400&q=80" alt="Watch">
+                                    </div>
+                                    <div class="card-body">
+                                        <div class="product-category">Men's • Quartz</div>
+                                        <h5>Classic White</h5>
+                                        <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i> <span>(61)</span></div>
+                                        <div class="price">$189</div>
+                                        <button class="btn-gold-sm"><i class="fa-solid fa-cart-plus me-2"></i>Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <!-- Pagination -->
+                        <nav class="mt-5">
+                            <ul class="pagination justify-content-center">
+                                <li class="page-item disabled"><a class="page-link bg-dark text-secondary border-0" href="#">Previous</a></li>
+                                <li class="page-item active"><a class="page-link bg-gold border-0 text-dark" href="#">1</a></li>
+                                <li class="page-item"><a class="page-link bg-dark text-white border-0" href="#">2</a></li>
+                                <li class="page-item"><a class="page-link bg-dark text-white border-0" href="#">3</a></li>
+                                <li class="page-item"><a class="page-link bg-dark text-white border-0" href="#">Next</a></li>
+                            </ul>
+                        </nav>
+
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+        <!-- END PAGE SHOP -->
+
+
+        <!-- ================================================== -->
+        <!-- PAGE 3: ABOUT                                       -->
+        <!-- ================================================== -->
+        <section id="page-about" class="page-section">
+
+            <div class="container my-5 pt-4">
+
+                <div class="text-center mb-5">
+                    <span class="text-uppercase gold-text fw-bold" style="letter-spacing:3px;font-size:0.8rem;">— Who We Are —</span>
+                    <h2 class="section-title">Crafted for Excellence</h2>
+                </div>
+
+                <!-- Story -->
+                <div class="row g-5 align-items-center about-story">
+                    <div class="col-lg-6">
+                        <img src="https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=800&q=80" class="img-fluid" alt="Watchmaking">
+                    </div>
+                    <div class="col-lg-6">
+                        <h3 class="gold-text fw-bold">Our Story</h3>
+                        <p class="text-white-50" style="line-height:1.9;">Founded in 2010, Golden Dial was born from a passion for horology and a desire to create timepieces that blend tradition with modern innovation. Every watch in our collection is meticulously designed and assembled using the finest materials, from Swiss movements to Italian leather straps.</p>
+                        <p class="text-white-50" style="line-height:1.9;">We believe a watch is more than an accessory — it's a companion for life's journey. Our mission is to offer luxury that is accessible, timeless, and built to last.</p>
+                        <div class="d-flex gap-4 mt-4">
+                            <div><span class="gold-text fs-1 fw-bold">12+</span><br><span class="text-white-50">Years of Craft</span></div>
+                            <div><span class="gold-text fs-1 fw-bold">50K+</span><br><span class="text-white-50">Happy Clients</span></div>
+                            <div><span class="gold-text fs-1 fw-bold">98%</span><br><span class="text-white-50">Satisfaction</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mission & Vision -->
+                <div class="row g-4 mt-5">
+                    <div class="col-md-6">
+                        <div class="contact-info-box" style="text-align:center;">
+                            <i class="fa-regular fa-eye"></i>
+                            <h4 class="gold-text">Our Vision</h4>
+                            <p class="text-white-50">To become the most trusted name in luxury timepieces, inspiring confidence and elegance in every moment.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="contact-info-box" style="text-align:center;">
+                            <i class="fa-regular fa-flag"></i>
+                            <h4 class="gold-text">Our Mission</h4>
+                            <p class="text-white-50">To deliver unmatched quality and design, ensuring every watch tells a story of precision, passion, and prestige.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Team -->
+                <div class="mt-5">
+                    <div class="text-center mb-4">
+                        <span class="text-uppercase gold-text fw-bold" style="letter-spacing:3px;font-size:0.8rem;">— The Team —</span>
+                        <h3 class="section-title">Meet the Artisans</h3>
+                    </div>
+                    <div class="row g-4">
+                        <div class="col-md-3 col-6">
+                            <div class="team-card">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&q=80" alt="Team">
+                                <h5>John Carter</h5>
+                                <div class="role">Master Watchmaker</div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-6">
+                            <div class="team-card">
+                                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200&q=80" alt="Team">
+                                <h5>Sarah Lee</h5>
+                                <div class="role">Design Director</div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-6">
+                            <div class="team-card">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&q=80" alt="Team">
+                                <h5>Marcus Webb</h5>
+                                <div class="role">Quality Control</div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-6">
+                            <div class="team-card">
+                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&q=80" alt="Team">
+                                <h5>Elena Rossi</h5>
+                                <div class="role">Customer Experience</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+        <!-- END PAGE ABOUT -->
+
+
+        <!-- ================================================== -->
+        <!-- PAGE 4: CONTACT                                     -->
+        <!-- ================================================== -->
+        <section id="page-contact" class="page-section">
+
+            <div class="container my-5 pt-4">
+
+                <div class="text-center mb-5">
+                    <span class="text-uppercase gold-text fw-bold" style="letter-spacing:3px;font-size:0.8rem;">— Get in Touch —</span>
+                    <h2 class="section-title">Let's Connect</h2>
+                </div>
+
+                <div class="row g-4">
+
+                    <!-- Contact Info -->
+                    <div class="col-lg-4" style="height: 200px;">
+                        <div class="contact-info-box">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <h5 class="fw-bold">Visit Us</h5>
+                            <p class="text-white-50">123 Luxury Avenue,<br>New York, NY 10001</p>
+                        </div>
+                        <div class="contact-info-box mt-4">
+                            <i class="fa-solid fa-phone"></i>
+                            <h5 class="fw-bold">Call Us</h5>
+                            <p class="text-white-50">+1 (800) 555‑GOLD<br>Mon–Sat 10AM – 8PM</p>
+                        </div>
+                        <div class="contact-info-box mt-4">
+                            <i class="fa-regular fa-envelope"></i>
+                            <h5 class="fw-bold">Email Us</h5>
+                            <p class="text-white-50">support@goldendial.com<br>press@goldendial.com</p>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="col-lg-8" style="height: 650px;">
+                        <div class="contact-info-box" style="border-color:rgba(212,175,55,0.15);">
+                            <h4 class="gold-text">Send a Message</h4>
+                            <form class="contact-form mt-4">
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label class="form-label">Your Name</label>
+                                        <input type="text" class="form-control" placeholder="John Doe">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">Email Address</label>
+                                        <input type="email" class="form-control" placeholder="john@example.com">
+                                    </div>
+                                    <div class="col-12">
+                                        <label class="form-label">Subject</label>
+                                        <input type="text" class="form-control" placeholder="Inquiry about...">
+                                    </div>
+                                    <div class="col-12">
+                                        <label class="form-label">Message</label>
+                                        <textarea class="form-control" rows="5" placeholder="Write your message here..."></textarea>
+                                    </div>
+                                    <div class="col-12">
+                                        <button type="submit" class="btn btn-gold w-100">Send Message <i class="fa-regular fa-paper-plane ms-2"></i></button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                        <!-- Map placeholder -->
+                      
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+        <!-- END PAGE CONTACT -->
+
+    </main>
+
+
+    <!-- ═══════════ FOOTER ═══════════ -->
+    <footer class="footer">
+        <div class="container">
+
+            <div class="row g-5">
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="d-flex align-items-center mb-3">
+                        <img src="https://img.icons8.com/color/48/000000/clock--v1.png" alt="Golden Dial" style="height:40px;">
+                        <span class="footer-brand ms-2">Golden Dial</span>
+                    </div>
+                    <p>Luxury timepieces crafted for the modern man. Each watch is a statement of elegance, precision, and timeless style.</p>
+                    <div class="social-icons mt-3">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#"><i class="fa-brands fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-6">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a onclick="showPage('home')">Home</a></li>
+                        <li><a onclick="showPage('shop')">Shop</a></li>
+                        <li><a onclick="showPage('about')">About</a></li>
+                        <li><a onclick="showPage('contact')">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2 col-md-6">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Warranty</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <h4>Stay in Touch</h4>
+                    <p>Subscribe to get exclusive offers, new arrivals, and style inspiration.</p>
+                    <div class="newsletter-input">
+                        <input type="email" placeholder="Your email address">
+                        <button><i class="fa-regular fa-paper-plane"></i></button>
+                    </div>
+                    <div class="payment-icons mt-4">
+                        <i class="fa-brands fa-cc-visa"></i>
+                        <i class="fa-brands fa-cc-mastercard"></i>
+                        <i class="fa-brands fa-cc-amex"></i>
+                        <i class="fa-brands fa-cc-paypal"></i>
+                        <i class="fa-brands fa-cc-apple-pay"></i>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                &copy; 2026 <span>Golden Dial</span> — All Rights Reserved. Crafted with <i class="fa-regular fa-heart" style="color:#d4af37;"></i> for watch enthusiasts.
+            </div>
+
+        </div>
+    </footer>
+
+
+    <!-- ═══════════ BOOTSTRAP JS + SPA ROUTER ═══════════ -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+        crossorigin="anonymous">
+    </script>
+
+    <script>
+        function showPage(pageId) {
+            // 1. Hide all sections
+            document.querySelectorAll('.page-section').forEach(el => {
+                el.classList.remove('active');
+            });
+
+            // 2. Show target section
+            const target = document.getElementById('page-' + pageId);
+            if (target) {
+                target.classList.add('active');
+            }
+
+            // 3. Update nav links active state
+            document.querySelectorAll('.nav-link[data-page]').forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('data-page') === pageId) {
+                    link.classList.add('active');
+                }
+            });
+
+            // 4. Update URL hash (optional)
+            if (history.pushState) {
+                history.pushState(null, null, '#' + pageId);
+            }
+
+            // 5. Scroll to top
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Handle back/forward browser buttons
+        window.addEventListener('hashchange', function() {
+            const hash = window.location.hash.replace('#', '');
+            if (hash && document.getElementById('page-' + hash)) {
+                showPage(hash);
+            } else {
+                showPage('home');
+            }
+        });
+
+        // Load page based on initial hash
+        document.addEventListener('DOMContentLoaded', function() {
+            const hash = window.location.hash.replace('#', '');
+            if (hash && document.getElementById('page-' + hash)) {
+                showPage(hash);
+            } else {
+                showPage('home');
+            }
+        });
+
+document.querySelectorAll('.product-wishlist').forEach(function(item) {
+    item.addEventListener('click', function(e) {
+        e.preventDefault();
+
+        let heart = this.querySelector('i');
+
+        if (heart.classList.contains('fa-regular')) {
+            heart.classList.remove('fa-regular');
+            heart.classList.add('fa-solid');
+            heart.style.color = 'red';
+        } else {
+            heart.classList.remove('fa-solid');
+            heart.classList.add('fa-regular');
+            heart.style.color = '';
+        }
+    });
+});
+
+let cartCount = 0;
+
+document.querySelectorAll('.add-to-cart').forEach(button => {
+    button.addEventListener('click', function() {
+        cartCount++;
+        document.getElementById('cart-count').innerText = cartCount;
+
+        alert("Product added to cart!");
+    });
+});
+
+
+    </script>
+
+</body>
+
+</html>
